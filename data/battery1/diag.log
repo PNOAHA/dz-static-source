@@ -1,0 +1,9 @@
+nohup: ignoring input
+[diag] device=cuda grid=64x16 restarts=2 cells=[(0.3, 400.0), (0.7, 400.0)]
+[diag] canary 基线 λ=5e-04 steps=500 mt=0.15 → 恢复率 ~0.5
+
+=== ① 正则扫描 (steps=500, mt=0.15) ===
+  λ=0e+00                t_ov=0.30 δ=400 → δ̂=  -216.6 ratio=0.542  (254s)
+  λ=0e+00                t_ov=0.70 δ=400 → δ̂=  -213.7 ratio=0.534  (526s)
+  λ=0e+00                MEAN ratio = 0.538
+

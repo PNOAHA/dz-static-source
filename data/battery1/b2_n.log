@@ -1,0 +1,9 @@
+nohup: ignoring input
+[battery2] axis=n preset=full world=4 tasks=96 fits=1152 R=12 lam=0.0 restarts=6 steps=500 cuda=True
+[battery2] 预注册判据已写死于源码 verdict_*(),跑后不得修改。
+Exception ignored in: <module 'threading' from '/opt/conda/envs/PyTorch-2.4.1/lib/python3.12/threading.py'>
+Traceback (most recent call last):
+  File "/opt/conda/envs/PyTorch-2.4.1/lib/python3.12/threading.py", line 1575, in _shutdown
+    def _shutdown():
+    
+KeyboardInterrupt: 

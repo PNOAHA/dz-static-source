@@ -1,0 +1,100 @@
+nohup: ignoring input
+[battery2] axis=delta preset=full world=4 tasks=72 fits=864 R=12 lam=0.0 restarts=6 steps=500 cuda=True
+[battery2] 预注册判据已写死于源码 verdict_*(),跑后不得修改。
+[w1] delta mt=0.00 d=100 B= 40 n=300 rep=01 -> ratio=0.870 gain=+0.390
+[w3] delta mt=0.00 d=100 B= 40 n=300 rep=03 -> ratio=0.947 gain=+0.420
+[w2] delta mt=0.00 d=100 B= 40 n=300 rep=02 -> ratio=0.593 gain=+0.187
+[w0] delta mt=0.00 d=100 B= 40 n=300 rep=00 -> ratio=0.617 gain=-0.075
+[w1] delta mt=0.00 d=100 B= 40 n=300 rep=05 -> ratio=0.567 gain=+0.171
+[w3] delta mt=0.00 d=100 B= 40 n=300 rep=07 -> ratio=0.631 gain=+0.035
+[w2] delta mt=0.00 d=100 B= 40 n=300 rep=06 -> ratio=1.120 gain=+0.666
+[w0] delta mt=0.00 d=100 B= 40 n=300 rep=04 -> ratio=0.467 gain=-0.111
+[w1] delta mt=0.00 d=100 B= 40 n=300 rep=09 -> ratio=1.094 gain=+0.256
+[w3] delta mt=0.00 d=100 B= 40 n=300 rep=11 -> ratio=0.987 gain=+0.623
+[w2] delta mt=0.00 d=100 B= 40 n=300 rep=10 -> ratio=0.713 gain=+0.357
+[w0] delta mt=0.00 d=100 B= 40 n=300 rep=08 -> ratio=0.549 gain=+0.350
+[w1] delta mt=0.00 d=200 B= 40 n=300 rep=01 -> ratio=1.058 gain=+0.806
+[w3] delta mt=0.00 d=200 B= 40 n=300 rep=03 -> ratio=0.730 gain=+0.542
+[w2] delta mt=0.00 d=200 B= 40 n=300 rep=02 -> ratio=0.738 gain=+0.642
+[w0] delta mt=0.00 d=200 B= 40 n=300 rep=00 -> ratio=1.023 gain=+0.728
+[w1] delta mt=0.00 d=200 B= 40 n=300 rep=05 -> ratio=0.933 gain=+0.727
+[w3] delta mt=0.00 d=200 B= 40 n=300 rep=07 -> ratio=0.647 gain=+0.541
+[w2] delta mt=0.00 d=200 B= 40 n=300 rep=06 -> ratio=1.075 gain=+0.847
+[w0] delta mt=0.00 d=200 B= 40 n=300 rep=04 -> ratio=0.850 gain=+0.629
+[w1] delta mt=0.00 d=200 B= 40 n=300 rep=09 -> ratio=0.606 gain=+0.371
+[w3] delta mt=0.00 d=200 B= 40 n=300 rep=11 -> ratio=0.871 gain=+0.732
+[w2] delta mt=0.00 d=200 B= 40 n=300 rep=10 -> ratio=0.913 gain=+0.591
+[w0] delta mt=0.00 d=200 B= 40 n=300 rep=08 -> ratio=0.676 gain=+0.460
+[w1] delta mt=0.00 d=400 B= 40 n=300 rep=01 -> ratio=0.856 gain=+0.925
+[w3] delta mt=0.00 d=400 B= 40 n=300 rep=03 -> ratio=0.929 gain=+0.917
+[w2] delta mt=0.00 d=400 B= 40 n=300 rep=02 -> ratio=0.814 gain=+0.927
+[w0] delta mt=0.00 d=400 B= 40 n=300 rep=00 -> ratio=0.850 gain=+0.911
+[w1] delta mt=0.00 d=400 B= 40 n=300 rep=05 -> ratio=0.648 gain=+0.809
+[w3] delta mt=0.00 d=400 B= 40 n=300 rep=07 -> ratio=0.872 gain=+0.901
+[w2] delta mt=0.00 d=400 B= 40 n=300 rep=06 -> ratio=0.682 gain=+0.906
+[w0] delta mt=0.00 d=400 B= 40 n=300 rep=04 -> ratio=0.958 gain=+0.938
+[w1] delta mt=0.00 d=400 B= 40 n=300 rep=09 -> ratio=1.010 gain=+0.928
+[w3] delta mt=0.00 d=400 B= 40 n=300 rep=11 -> ratio=0.850 gain=+0.950
+[w2] delta mt=0.00 d=400 B= 40 n=300 rep=10 -> ratio=0.896 gain=+0.946
+[w0] delta mt=0.00 d=400 B= 40 n=300 rep=08 -> ratio=0.852 gain=+0.876
+[w1] delta mt=0.15 d=100 B= 40 n=300 rep=01 -> ratio=0.496 gain=+0.025
+[w3] delta mt=0.15 d=100 B= 40 n=300 rep=03 -> ratio=0.567 gain=+0.043
+[w2] delta mt=0.15 d=100 B= 40 n=300 rep=02 -> ratio=0.683 gain=+0.121
+[w0] delta mt=0.15 d=100 B= 40 n=300 rep=00 -> ratio=0.674 gain=+0.151
+[w1] delta mt=0.15 d=100 B= 40 n=300 rep=05 -> ratio=0.591 gain=+0.052
+[w3] delta mt=0.15 d=100 B= 40 n=300 rep=07 -> ratio=0.636 gain=+0.118
+[w2] delta mt=0.15 d=100 B= 40 n=300 rep=06 -> ratio=0.552 gain=+0.085
+[w0] delta mt=0.15 d=100 B= 40 n=300 rep=04 -> ratio=0.678 gain=+0.099
+[w1] delta mt=0.15 d=100 B= 40 n=300 rep=09 -> ratio=0.683 gain=+0.119
+[w3] delta mt=0.15 d=100 B= 40 n=300 rep=11 -> ratio=0.575 gain=+0.057
+[w2] delta mt=0.15 d=100 B= 40 n=300 rep=10 -> ratio=0.616 gain=+0.081
+[w0] delta mt=0.15 d=100 B= 40 n=300 rep=08 -> ratio=0.579 gain=+0.093
+[w1] delta mt=0.15 d=200 B= 40 n=300 rep=01 -> ratio=0.650 gain=+0.120
+[w3] delta mt=0.15 d=200 B= 40 n=300 rep=03 -> ratio=0.394 gain=+0.109
+[w2] delta mt=0.15 d=200 B= 40 n=300 rep=02 -> ratio=0.684 gain=+0.337
+[w0] delta mt=0.15 d=200 B= 40 n=300 rep=00 -> ratio=0.611 gain=+0.091
+[w1] delta mt=0.15 d=200 B= 40 n=300 rep=05 -> ratio=0.590 gain=+0.397
+[w3] delta mt=0.15 d=200 B= 40 n=300 rep=07 -> ratio=0.548 gain=+0.263
+[w2] delta mt=0.15 d=200 B= 40 n=300 rep=06 -> ratio=0.585 gain=+0.355
+[w0] delta mt=0.15 d=200 B= 40 n=300 rep=04 -> ratio=0.608 gain=+0.111
+[w1] delta mt=0.15 d=200 B= 40 n=300 rep=09 -> ratio=0.619 gain=+0.336
+[w3] delta mt=0.15 d=200 B= 40 n=300 rep=11 -> ratio=0.534 gain=+0.267
+[w2] delta mt=0.15 d=200 B= 40 n=300 rep=10 -> ratio=0.598 gain=+0.404
+[w0] delta mt=0.15 d=200 B= 40 n=300 rep=08 -> ratio=0.353 gain=+0.329
+[w1] delta mt=0.15 d=400 B= 40 n=300 rep=01 -> ratio=0.564 gain=+0.251
+[w3] delta mt=0.15 d=400 B= 40 n=300 rep=03 -> ratio=0.564 gain=+0.378
+[w2] delta mt=0.15 d=400 B= 40 n=300 rep=02 -> ratio=0.513 gain=+0.360
+[w0] delta mt=0.15 d=400 B= 40 n=300 rep=00 -> ratio=0.432 gain=+0.327
+[w1] delta mt=0.15 d=400 B= 40 n=300 rep=05 -> ratio=0.511 gain=+0.378
+[w3] delta mt=0.15 d=400 B= 40 n=300 rep=07 -> ratio=0.599 gain=+0.643
+[w2] delta mt=0.15 d=400 B= 40 n=300 rep=06 -> ratio=0.502 gain=+0.385
+[w0] delta mt=0.15 d=400 B= 40 n=300 rep=04 -> ratio=0.434 gain=+0.347
+[w1] delta mt=0.15 d=400 B= 40 n=300 rep=09 -> ratio=0.553 gain=+0.355
+[w3] delta mt=0.15 d=400 B= 40 n=300 rep=11 -> ratio=0.384 gain=+0.252
+[w2] delta mt=0.15 d=400 B= 40 n=300 rep=10 -> ratio=0.480 gain=+0.330
+[w0] delta mt=0.15 d=400 B= 40 n=300 rep=08 -> ratio=0.472 gain=+0.380
+
+H 线 Battery 2 承重轴体检报告   axis=delta preset=full
+配置: lam=0.0 restarts=6 steps=500 R=12 t_ov=0.3 grid=64x16   wall=27326s
+
+====================================================================
+AXIS delta — 结论在小漂移下是否仍成立
+====================================================================
+  delta=   100:  ratio mt=0 0.763+/-0.066 (n=12)   mt=0.15 0.611+/-0.018 (n=12)
+              gap=+0.152  pooledSE=0.068  = 2.2 SE   [不显著]
+              werr_gain=+0.180+/-0.040 (n=24) = 4.5 SE   [代价律成立]
+  delta=   200:  ratio mt=0 0.843+/-0.047 (n=12)   mt=0.15 0.565+/-0.028 (n=12)
+              gap=+0.279  pooledSE=0.055  = 5.1 SE   [可识别性成立]
+              werr_gain=+0.447+/-0.047 (n=24) = 9.5 SE   [代价律成立]
+  delta=   400:  ratio mt=0 0.851+/-0.030 (n=12)   mt=0.15 0.501+/-0.018 (n=12)
+              gap=+0.351  pooledSE=0.035  = 10.0 SE   [可识别性成立]
+              werr_gain=+0.638+/-0.059 (n=24) = 10.9 SE   [代价律成立]
+
+VERDICT[delta]: DELTA-SCOPE-LIMITED — delta=100 Ma 处效应不显著;论文**必须写明漂移量级下界**,不得笼统声称适用于一切 unroofing。
+
+--------------------------------------------------------------------
+[crosscheck] delta=400 重跑 vs out_anchor 既有结果(同种子族、同配置)
+  mt=0.00: 新 0.851+/-0.030(n=12)  旧 0.855+/-0.030(n=12)  diff=-0.003 (一致)
+  mt=0.15: 新 0.501+/-0.018(n=12)  旧 0.500+/-0.018(n=12)  diff=+0.000 (一致)
+
+[done] out_battery2/  fig=out_battery2/fig_battery2.png  wall=27326s

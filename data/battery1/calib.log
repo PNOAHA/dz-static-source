@@ -1,0 +1,18 @@
+nohup: ignoring input
+[calib] world=4 tasks=6 grid=64x16 δ=400.0 restarts=2 cuda=True
+[w3] mt=0.30 steps= 500 → δ̂= -218.2 ratio=0.545
+[w0] mt=0.00 steps= 500 → δ̂= -379.2 ratio=0.948
+[w1] mt=0.00 steps=1000 → δ̂= -389.7 ratio=0.974
+[w2] mt=0.00 steps=1500 → δ̂= -388.8 ratio=0.972
+[w0] mt=0.30 steps=1000 → δ̂= -226.4 ratio=0.566
+[w1] mt=0.30 steps=1500 → δ̂= -233.7 ratio=0.584
+
+=== ratio 表 (行=mt, 列=steps) ===
+  mt \ steps |     500    1000    1500
+       0.00 |   0.948   0.974   0.972
+       0.30 |   0.545   0.566   0.584
+
+=== 建议 ===
+  mt=0 在 steps=500 已达 ratio=0.95(≥0.90) → mixdrift 用 steps=500
+  mt=0.30 跨 steps 变化=+0.039 (steps-无关,简并卡住(符合预期))
+[done] out_calib/ wall=1251s

@@ -1,0 +1,11 @@
+H 线 mt=0 锚点归因报告  R=12  delta=400 Ma  steps=500  wall=1s
+
+  baseline (mt=0, lam=5e-4, r=2, 取自 out_rep 同种子): mean=0.698 n=12
+  A_lam0_r2    (mt=0.00 lam=0e+00 r=2): mean=0.743 sd=0.187 se=0.054 n=12   配对Δ vs baseline = +0.045 ± 0.004 (+11.0 SE)
+  B_lam5e4_r6  (mt=0.00 lam=5e-04 r=6): mean=0.810 sd=0.097 se=0.028 n=12   配对Δ vs baseline = +0.111 ± 0.042 (+2.7 SE)
+  C_lam0_r6    (mt=0.00 lam=0e+00 r=6): mean=0.855 sd=0.102 se=0.030 n=12   配对Δ vs baseline = +0.157 ± 0.041 (+3.8 SE)
+  D_mt15_r6    (mt=0.15 lam=0e+00 r=6): mean=0.500 sd=0.064 se=0.018 n=12
+
+最优配置 C(λ=0,r=6) mean = 0.855   baseline = 0.698   提升 = +0.157
+最优配置下 mt=0 vs mt=0.15 差距 = 0.855 − 0.500 = +0.355
+VERDICT: ANCHOR-RECOVERED — 0.669 是正则/优化伪影;mt=0 实为高度可识别。identifiability 主张可升级,须用 λ=0,r=6 重跑 ratio(mt) 全曲线

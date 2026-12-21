@@ -1,0 +1,37 @@
+nohup: ignoring input
+[diagmp] world=4 tasks=16 restarts=2 cuda=True
+[diagmp] canary 基线 λ=5e-4 steps=500 mt=0.15 → 恢复率 0.515(49格实测)
+
+[w3] #03 reg  λ=1e-04 st=500 mt=0.15 t_ov=0.70 → δ̂= -207.7 ratio=0.519
+[w2] #02 reg  λ=1e-04 st=500 mt=0.15 t_ov=0.30 → δ̂= -213.1 ratio=0.533
+[w1] #01 reg  λ=0e+00 st=500 mt=0.15 t_ov=0.70 → δ̂= -213.7 ratio=0.534
+[w0] #00 reg  λ=0e+00 st=500 mt=0.15 t_ov=0.30 → δ̂= -216.6 ratio=0.542
+[w2] #06 reg  λ=2e-03 st=500 mt=0.15 t_ov=0.30 → δ̂= -175.0 ratio=0.438
+[w3] #07 reg  λ=2e-03 st=500 mt=0.15 t_ov=0.70 → δ̂= -107.8 ratio=0.270
+[w1] #05 reg  λ=5e-04 st=500 mt=0.15 t_ov=0.70 → δ̂= -195.3 ratio=0.488
+[w0] #04 reg  λ=5e-04 st=500 mt=0.15 t_ov=0.30 → δ̂= -203.3 ratio=0.508
+[w2] #10 conv λ=5e-04 st=1500 mt=0.15 t_ov=0.30 → δ̂= -209.8 ratio=0.524
+[w3] #11 conv λ=5e-04 st=1500 mt=0.15 t_ov=0.70 → δ̂= -190.9 ratio=0.477
+[w1] #09 conv λ=0e+00 st=1500 mt=0.15 t_ov=0.70 → δ̂= -222.4 ratio=0.556
+[w0] #08 conv λ=0e+00 st=1500 mt=0.15 t_ov=0.30 → δ̂= -230.7 ratio=0.577
+[w2] #14 mix  λ=0e+00 st=1500 mt=0.15 t_ov=0.30 → δ̂= -230.8 ratio=0.577
+[w3] #15 mix  λ=0e+00 st=1500 mt=0.15 t_ov=0.70 → δ̂= -222.4 ratio=0.556
+[w1] #13 mix  λ=0e+00 st=1500 mt=0.00 t_ov=0.70 → δ̂= -416.2 ratio=1.041
+[w0] #12 mix  λ=0e+00 st=1500 mt=0.00 t_ov=0.30 → δ̂= -415.0 ratio=1.037
+
+=== ① 正则扫描 (steps=500, mt=0.15) — λ 越大 ratio 越低?(平方罚拽δ) ===
+  λ=0e+00: mean ratio = 0.538
+  λ=1e-04: mean ratio = 0.526
+  λ=5e-04: mean ratio = 0.498
+  λ=2e-03: mean ratio = 0.354
+=== ② 收敛检验 (steps=1500) — δ̂ 是否爬向真值? ===
+  λ=0e+00 steps=1500: mean ratio = 0.566
+  λ=5e-04 steps=1500: mean ratio = 0.501
+=== ③ mixing 对照 (λ=0, steps=1500) — 简并根源? ===
+  mt=0.00 常数权重  : mean ratio = 1.039
+  mt=0.15 canary设定: mean ratio = 0.567
+
+最佳配置(λ=0, steps=1500)平均恢复率 = 0.566
+VERDICT: PHYSICAL — 与正则/步数无关,'漂移幅度与 mixing 简并'成立,据此设计全量
+ROOT-CAUSE: 常数 mixing 恢复率显著更高 → **简并根源=mixing 趋势**(写进论文)
+[done] out_diag/ wall=2023s

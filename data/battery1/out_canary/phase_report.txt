@@ -1,0 +1,6 @@
+H 线 Battery 1 canary 相图报告  preset=canary world=4 cells=49/49  wall=9942s
+grid=64x16 restarts=3 steps=500
+可识别格点 4/49 (可识别=True, 简并=True)
+ρ 范围 [0.089,0.494]  δ 范围 [0,400] Ma
+
+VERDICT: GO(相图有可识别/简并边界=有结构,值得上全量 Battery 1)

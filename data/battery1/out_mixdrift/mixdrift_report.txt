@@ -1,0 +1,23 @@
+H 线 mixing×drift 相图报告  preset=canary cells=49/49 wall=6650s  grid=64x16 restarts=2
+
+=== ① drift 恢复率 随 mixing 时变幅度 mt (每行平均, δ>0) ===
+  mt=0.00: mean ratio = 0.645
+  mt=0.05: mean ratio = 0.557
+  mt=0.10: mean ratio = 0.504
+  mt=0.15: mean ratio = 0.487
+  mt=0.20: mean ratio = 0.483
+  mt=0.25: mean ratio = 0.493
+  mt=0.30: mean ratio = 0.433
+
+=== ② 静态假设代价 werr_gain 随 drift δ (每列平均) ===
+  δ=0 Ma: mean werr_gain = -0.005
+  δ=67 Ma: mean werr_gain = +0.045
+  δ=133 Ma: mean werr_gain = +0.106
+  δ=200 Ma: mean werr_gain = +0.136
+  δ=267 Ma: mean werr_gain = +0.342
+  δ=333 Ma: mean werr_gain = +0.509
+  δ=400 Ma: mean werr_gain = +0.402
+
+头条: mt=0 恢复率 0.65 → mt=0.30 恢复率 0.43
+代价单调性: δ=0 gain -0.00 → δ=400 gain +0.40
+VERDICT: REVIEW — 见汇总,可识别性/代价趋势不如预期,查设定

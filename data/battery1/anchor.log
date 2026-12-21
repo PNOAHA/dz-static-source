@@ -1,0 +1,66 @@
+nohup: ignoring input
+[anchor] world=4 tasks=48 R=12 delta=400.0 steps=500 cuda=True
+    A_lam0_r2   : mt=0.00 lam=0e+00 restarts=2
+    B_lam5e4_r6 : mt=0.00 lam=5e-04 restarts=6
+    C_lam0_r6   : mt=0.00 lam=0e+00 restarts=6
+    D_mt15_r6   : mt=0.15 lam=0e+00 restarts=6
+[w1] A_lam0_r2    rep=01 seed=90007 → δ̂= -342.3 ratio=0.856
+[w2] A_lam0_r2    rep=02 seed=90014 → δ̂= -270.5 ratio=0.676
+[w3] A_lam0_r2    rep=03 seed=90021 → δ̂= -331.3 ratio=0.828
+[w0] A_lam0_r2    rep=00 seed=90000 → δ̂= -339.9 ratio=0.850
+[w1] A_lam0_r2    rep=05 seed=90035 → δ̂= -162.0 ratio=0.405
+[w2] A_lam0_r2    rep=06 seed=90042 → δ̂= -272.6 ratio=0.682
+[w3] A_lam0_r2    rep=07 seed=90049 → δ̂= -348.7 ratio=0.872
+[w0] A_lam0_r2    rep=04 seed=90028 → δ̂= -369.3 ratio=0.923
+[w1] A_lam0_r2    rep=09 seed=90063 → δ̂= -387.5 ratio=0.969
+[w2] A_lam0_r2    rep=10 seed=90070 → δ̂= -194.4 ratio=0.486
+[w3] A_lam0_r2    rep=11 seed=90077 → δ̂= -341.6 ratio=0.854
+[w0] A_lam0_r2    rep=08 seed=90056 → δ̂= -206.5 ratio=0.516
+[w1] B_lam5e4_r6  rep=01 seed=90007 → δ̂= -327.5 ratio=0.819
+[w2] B_lam5e4_r6  rep=02 seed=90014 → δ̂= -329.5 ratio=0.824
+[w3] B_lam5e4_r6  rep=03 seed=90021 → δ̂= -348.8 ratio=0.872
+[w0] B_lam5e4_r6  rep=00 seed=90000 → δ̂= -311.7 ratio=0.779
+[w1] B_lam5e4_r6  rep=05 seed=90035 → δ̂= -251.6 ratio=0.629
+[w2] B_lam5e4_r6  rep=06 seed=90042 → δ̂= -255.1 ratio=0.638
+[w3] B_lam5e4_r6  rep=07 seed=90049 → δ̂= -328.0 ratio=0.820
+[w0] B_lam5e4_r6  rep=04 seed=90028 → δ̂= -363.3 ratio=0.908
+[w1] B_lam5e4_r6  rep=09 seed=90063 → δ̂= -385.0 ratio=0.962
+[w2] B_lam5e4_r6  rep=10 seed=90070 → δ̂= -343.7 ratio=0.859
+[w3] B_lam5e4_r6  rep=11 seed=90077 → δ̂= -325.9 ratio=0.815
+[w0] B_lam5e4_r6  rep=08 seed=90056 → δ̂= -316.5 ratio=0.791
+[w1] C_lam0_r6    rep=01 seed=90007 → δ̂= -342.3 ratio=0.856
+[w2] C_lam0_r6    rep=02 seed=90014 → δ̂= -342.5 ratio=0.856
+[w3] C_lam0_r6    rep=03 seed=90021 → δ̂= -371.6 ratio=0.929
+[w0] C_lam0_r6    rep=00 seed=90000 → δ̂= -339.9 ratio=0.850
+[w1] C_lam0_r6    rep=05 seed=90035 → δ̂= -259.2 ratio=0.648
+[w2] C_lam0_r6    rep=06 seed=90042 → δ̂= -272.6 ratio=0.682
+[w3] C_lam0_r6    rep=07 seed=90049 → δ̂= -348.7 ratio=0.872
+[w0] C_lam0_r6    rep=04 seed=90028 → δ̂= -383.2 ratio=0.958
+[w1] C_lam0_r6    rep=09 seed=90063 → δ̂= -404.1 ratio=1.010
+[w2] C_lam0_r6    rep=10 seed=90070 → δ̂= -358.6 ratio=0.896
+[w3] C_lam0_r6    rep=11 seed=90077 → δ̂= -340.1 ratio=0.850
+[w0] C_lam0_r6    rep=08 seed=90056 → δ̂= -340.6 ratio=0.852
+[w1] D_mt15_r6    rep=01 seed=93007 → δ̂= -225.5 ratio=0.564
+[w2] D_mt15_r6    rep=02 seed=93014 → δ̂= -205.2 ratio=0.513
+[w3] D_mt15_r6    rep=03 seed=93021 → δ̂= -225.7 ratio=0.564
+[w0] D_mt15_r6    rep=00 seed=93000 → δ̂= -172.8 ratio=0.432
+[w1] D_mt15_r6    rep=05 seed=93035 → δ̂= -204.3 ratio=0.511
+[w2] D_mt15_r6    rep=06 seed=93042 → δ̂= -200.7 ratio=0.502
+[w3] D_mt15_r6    rep=07 seed=93049 → δ̂= -239.4 ratio=0.599
+[w0] D_mt15_r6    rep=04 seed=93028 → δ̂= -173.5 ratio=0.434
+[w2] D_mt15_r6    rep=10 seed=93070 → δ̂= -190.5 ratio=0.476
+[w1] D_mt15_r6    rep=09 seed=93063 → δ̂= -221.3 ratio=0.553
+[w3] D_mt15_r6    rep=11 seed=93077 → δ̂= -153.4 ratio=0.384
+[w0] D_mt15_r6    rep=08 seed=93056 → δ̂= -188.2 ratio=0.471
+Traceback (most recent call last):
+  File "/private/battery1/anchor_test.py", line 233, in <module>
+    main()
+  File "/private/battery1/anchor_test.py", line 175, in main
+    base_map = load_baseline(args.rep_dir, seeds0)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/battery1/anchor_test.py", line 106, in load_baseline
+    if abs(float(d["mt"])) < 1e-9:
+                 ~^^^^^^
+  File "/opt/conda/envs/PyTorch-2.4.1/lib/python3.12/site-packages/numpy/lib/npyio.py", line 263, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive")
+KeyError: 'mt is not a file in the archive'

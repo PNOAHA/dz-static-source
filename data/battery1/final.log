@@ -1,0 +1,92 @@
+nohup: ignoring input
+[final] world=4 tasks=72 fits=504 R=12 lam=0.0 r=6 sat=r=12 cuda=True
+[w3] curve mt=0.05 r= 6 rep=03 → δ̂= -224.0 ratio=0.560
+[w1] curve mt=0.05 r= 6 rep=01 → δ̂= -166.4 ratio=0.416
+[w2] curve mt=0.05 r= 6 rep=02 → δ̂= -229.5 ratio=0.574
+[w0] curve mt=0.05 r= 6 rep=00 → δ̂= -209.5 ratio=0.524
+[w3] curve mt=0.05 r= 6 rep=07 → δ̂= -257.9 ratio=0.645
+[w1] curve mt=0.05 r= 6 rep=05 → δ̂= -200.1 ratio=0.500
+[w2] curve mt=0.05 r= 6 rep=06 → δ̂= -204.3 ratio=0.511
+[w0] curve mt=0.05 r= 6 rep=04 → δ̂= -320.3 ratio=0.801
+[w3] curve mt=0.05 r= 6 rep=11 → δ̂= -219.1 ratio=0.548
+[w1] curve mt=0.05 r= 6 rep=09 → δ̂= -192.3 ratio=0.481
+[w2] curve mt=0.05 r= 6 rep=10 → δ̂= -232.9 ratio=0.582
+[w0] curve mt=0.05 r= 6 rep=08 → δ̂= -296.8 ratio=0.742
+[w3] curve mt=0.10 r= 6 rep=03 → δ̂= -178.8 ratio=0.447
+[w1] curve mt=0.10 r= 6 rep=01 → δ̂= -162.3 ratio=0.406
+[w2] curve mt=0.10 r= 6 rep=02 → δ̂= -172.6 ratio=0.431
+[w0] curve mt=0.10 r= 6 rep=00 → δ̂= -214.1 ratio=0.535
+[w3] curve mt=0.10 r= 6 rep=07 → δ̂= -167.4 ratio=0.419
+[w1] curve mt=0.10 r= 6 rep=05 → δ̂= -218.8 ratio=0.547
+[w2] curve mt=0.10 r= 6 rep=06 → δ̂= -158.8 ratio=0.397
+[w0] curve mt=0.10 r= 6 rep=04 → δ̂= -228.5 ratio=0.571
+[w3] curve mt=0.10 r= 6 rep=11 → δ̂= -203.6 ratio=0.509
+[w1] curve mt=0.10 r= 6 rep=09 → δ̂= -170.8 ratio=0.427
+[w2] curve mt=0.10 r= 6 rep=10 → δ̂= -180.6 ratio=0.451
+[w0] curve mt=0.10 r= 6 rep=08 → δ̂= -243.0 ratio=0.608
+[w3] curve mt=0.20 r= 6 rep=03 → δ̂= -207.3 ratio=0.518
+[w1] curve mt=0.20 r= 6 rep=01 → δ̂= -177.5 ratio=0.444
+[w2] curve mt=0.20 r= 6 rep=02 → δ̂= -166.5 ratio=0.416
+[w0] curve mt=0.20 r= 6 rep=00 → δ̂= -215.9 ratio=0.540
+[w3] curve mt=0.20 r= 6 rep=07 → δ̂= -212.4 ratio=0.531
+[w1] curve mt=0.20 r= 6 rep=05 → δ̂= -203.9 ratio=0.510
+[w2] curve mt=0.20 r= 6 rep=06 → δ̂= -212.3 ratio=0.531
+[w0] curve mt=0.20 r= 6 rep=04 → δ̂= -206.5 ratio=0.516
+[w3] curve mt=0.20 r= 6 rep=11 → δ̂= -194.4 ratio=0.486
+[w1] curve mt=0.20 r= 6 rep=09 → δ̂= -203.3 ratio=0.508
+[w2] curve mt=0.20 r= 6 rep=10 → δ̂= -216.3 ratio=0.541
+[w0] curve mt=0.20 r= 6 rep=08 → δ̂= -191.3 ratio=0.478
+[w3] curve mt=0.25 r= 6 rep=03 → δ̂= -219.3 ratio=0.548
+[w1] curve mt=0.25 r= 6 rep=01 → δ̂= -235.2 ratio=0.588
+[w2] curve mt=0.25 r= 6 rep=02 → δ̂= -230.6 ratio=0.577
+[w0] curve mt=0.25 r= 6 rep=00 → δ̂= -215.9 ratio=0.540
+[w3] curve mt=0.25 r= 6 rep=07 → δ̂= -195.0 ratio=0.487
+[w1] curve mt=0.25 r= 6 rep=05 → δ̂= -203.0 ratio=0.508
+[w2] curve mt=0.25 r= 6 rep=06 → δ̂= -166.7 ratio=0.417
+[w0] curve mt=0.25 r= 6 rep=04 → δ̂= -197.8 ratio=0.494
+[w3] curve mt=0.25 r= 6 rep=11 → δ̂= -196.8 ratio=0.492
+[w1] curve mt=0.25 r= 6 rep=09 → δ̂= -220.7 ratio=0.552
+[w2] curve mt=0.25 r= 6 rep=10 → δ̂= -202.2 ratio=0.505
+[w0] curve mt=0.25 r= 6 rep=08 → δ̂= -163.1 ratio=0.408
+[w3] curve mt=0.30 r= 6 rep=03 → δ̂= -186.0 ratio=0.465
+[w1] curve mt=0.30 r= 6 rep=01 → δ̂= -210.6 ratio=0.526
+[w2] curve mt=0.30 r= 6 rep=02 → δ̂= -196.1 ratio=0.490
+[w0] curve mt=0.30 r= 6 rep=00 → δ̂= -217.8 ratio=0.544
+[w3] curve mt=0.30 r= 6 rep=07 → δ̂= -175.6 ratio=0.439
+[w1] curve mt=0.30 r= 6 rep=05 → δ̂= -217.4 ratio=0.544
+[w2] curve mt=0.30 r= 6 rep=06 → δ̂= -235.7 ratio=0.589
+[w0] curve mt=0.30 r= 6 rep=04 → δ̂= -238.8 ratio=0.597
+[w3] curve mt=0.30 r= 6 rep=11 → δ̂= -197.2 ratio=0.493
+[w1] curve mt=0.30 r= 6 rep=09 → δ̂= -209.2 ratio=0.523
+[w2] curve mt=0.30 r= 6 rep=10 → δ̂= -191.7 ratio=0.479
+[w0] curve mt=0.30 r= 6 rep=08 → δ̂= -206.8 ratio=0.517
+[w3] sat   mt=0.00 r=12 rep=03 → δ̂= -371.6 ratio=0.929
+[w1] sat   mt=0.00 r=12 rep=01 → δ̂= -351.6 ratio=0.879
+[w2] sat   mt=0.00 r=12 rep=02 → δ̂= -365.7 ratio=0.914
+[w0] sat   mt=0.00 r=12 rep=00 → δ̂= -351.5 ratio=0.879
+[w3] sat   mt=0.00 r=12 rep=07 → δ̂= -348.7 ratio=0.872
+[w1] sat   mt=0.00 r=12 rep=05 → δ̂= -259.2 ratio=0.648
+[w2] sat   mt=0.00 r=12 rep=06 → δ̂= -272.6 ratio=0.682
+[w0] sat   mt=0.00 r=12 rep=04 → δ̂= -398.3 ratio=0.996
+[w3] sat   mt=0.00 r=12 rep=11 → δ̂= -340.2 ratio=0.850
+[w1] sat   mt=0.00 r=12 rep=09 → δ̂= -404.1 ratio=1.010
+[w2] sat   mt=0.00 r=12 rep=10 → δ̂= -358.6 ratio=0.896
+[w0] sat   mt=0.00 r=12 rep=08 → δ̂= -339.4 ratio=0.849
+
+H 线 最优配置 ratio(mt) 主曲线报告  lam=0.0 restarts=6 R=12 delta=400 Ma  wall=15969s
+
+  mt=0.00: mean=0.855 sd=0.102 se=0.030 n=12   (旧配置 0.669)
+  mt=0.05: mean=0.574 sd=0.109 se=0.032 n=12   (旧配置 0.477)
+  mt=0.10: mean=0.479 sd=0.071 se=0.021 n=12   (旧配置 0.437)
+  mt=0.15: mean=0.500 sd=0.064 se=0.018 n=12   (旧配置 0.455)
+  mt=0.20: mean=0.502 sd=0.039 se=0.011 n=12   (旧配置 0.446)
+  mt=0.25: mean=0.510 sd=0.056 se=0.016 n=12   (旧配置 0.464)
+  mt=0.30: mean=0.517 sd=0.047 se=0.014 n=12   (旧配置 0.473)
+
+  饱和检验 mt=0 r=12: mean=0.867 se=0.031 n=12  (vs r=6 的 0.855)
+
+mt=0 0.855 vs mt>0 最高 0.574 → gap=+0.281 pooled SE=0.043 (6.5 SE)
+mt>0 内部趋势: slope=-0.108/单位mt  SE=0.109  t=-1.0 (|t|<2 视为平坦)  极差=0.095
+VERDICT: THRESHOLD-CONFIRMED — 任何 mt>0 即触天花板、与幅度无关(mt>0 内部无显著趋势);阈值结构成立(论文主结论)
+
+[done] out_final/ wall=15969s

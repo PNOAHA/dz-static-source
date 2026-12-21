@@ -1,0 +1,12 @@
+H 线 ratio(mt) 重复实验报告  R=16 seeds/mt  delta=400 Ma  steps=500 restarts=2  wall=7112s
+
+  mt=0.00: mean=0.669  sd=0.170  se=0.042  n=16
+  mt=0.05: mean=0.477  sd=0.102  se=0.025  n=16
+  mt=0.10: mean=0.437  sd=0.057  se=0.014  n=16
+  mt=0.15: mean=0.455  sd=0.041  se=0.010  n=16
+  mt=0.20: mean=0.446  sd=0.052  se=0.013  n=16
+  mt=0.25: mean=0.464  sd=0.057  se=0.014  n=16
+  mt=0.30: mean=0.473  sd=0.041  se=0.010  n=16
+
+效应: mt=0 0.669 → mt=0.30 0.473  差=+0.196  pooled SE=0.044  → 4.5 SE
+VERDICT: PARTIAL — 衰减显著(>3SE)但 mt=0 仅 0.67<0.85:漂移幅度即使 mixing 恒定也只能部分恢复,主张须改述为'相对可识别性'
