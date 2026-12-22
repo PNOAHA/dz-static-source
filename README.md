@@ -2,13 +2,25 @@
 
 Lujia Pan · [ORCID 0009-0004-2103-0193](https://orcid.org/0009-0004-2103-0193)  
 School of Mathematical Sciences, Hebei Normal University  
-Target journal *Geochronology* · Version 1.0.0 · 21 December 2026
+Target journal *Geochronology* · Version 1.0.1 · 22 December 2026
+
+## Figure 1 in the manuscript
+
+Use `figures/fig01_revised.pdf` for Figure 1 and `figures/fig02.pdf` through `figures/fig06.pdf` for Figures 2 to 6. Version 1.0.1 adds the revised schematic, its plotting script and a PNG of the earlier figure for the comparison of the two designs. The synthetic data and fitted results are unchanged.
+
+In a fresh writable copy of the archive, run the following command from the archive root with NumPy, SciPy, Matplotlib and Pillow (tested with Pillow 13.0.0 and the versions below).
+
+```sh
+python -B code/fig01_revised/make_fig01_v5.py
+```
+
+The script writes `fig01_v5.pdf` beside itself. Compare this file with `figures/fig01_revised.pdf`. It also writes `fig01_v5_after.png`, `fig01b_v5_zoom.png` and `fig01_before_vs_after.png`. Leave the supplied `fig01_v4_before.png` beside the script for the last step. The script runs its own text layout checks. The optional `layout_check` module is not distributed or required.
 
 ## Reproduce the analysis from saved fits
 
 Use Python 3.12 in a writable copy of this directory. The tested versions were Python 3.12.16, NumPy 2.5.4, Matplotlib 3.11.2 and SciPy 1.18.1. The two commands below require NumPy and Matplotlib. SciPy is also used by the original generators. No accelerator or PyTorch installation is needed to check the stored results and draw the figures.
 
-Run these commands from the directory containing this file.
+Run these commands from the directory containing this file. The second command reproduces the original six figures from v1.0.0, including the earlier Figure 1 in `figures/fig01.pdf`. Use the separate command above for the revised Figure 1.
 
 ```sh
 python -B code/verify_from_npz.py
@@ -26,7 +38,7 @@ The scripts leave archived outputs intact and write to `reproduced/`.
 
 ## Files and experimental design
 
-`code/` contains 11 original Python modules and the two reproduction scripts. `figures/` contains the six reference PDFs. `data/battery1/` contains 574 NPZ files (568 individual records and six cached summaries), 12 logs, seven text reports, seven original PNG figures, the original run instructions (`README_RUN.md`) and all 11 original Python files. This directory mirrors the complete run tree. The same 11 modules are also in `code/` for convenient execution. Individual records store selected fit outputs. The archive does not contain per-grain draws, horizon-level fitted vectors or all restart trajectories. The generator and seed rules describe how to recreate the synthetic sections.
+`code/` contains 11 original Python modules and the two reproduction scripts at its top level. `code/fig01_revised/` contains the new script and its comparison input. `figures/` contains the six original reference PDFs and the revised Figure 1. `data/battery1/` contains 574 NPZ files (568 individual records and six cached summaries), 12 logs, seven text reports, seven original PNG figures, the original run instructions (`README_RUN.md`) and all 11 original Python files. This directory mirrors the complete run tree. The same 11 modules are also in `code/` for convenient execution. Individual records store selected fit outputs. The archive does not contain per-grain draws, horizon-level fitted vectors or all restart trajectories. The generator and seed rules describe how to recreate the synthetic sections.
 
 | Directory | NPZ files | Role |
 | --- | ---: | --- |
